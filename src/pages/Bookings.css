@@ -1,0 +1,143 @@
+.booking-page {
+  padding: 80px 8%;
+  min-height: 100vh;
+  background: #f8f8fc;
+}
+
+.booking-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px auto;
+}
+
+.booking-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(139, 92, 246, 0.08);
+  color: #7c3aed;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.booking-header h1 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 15px;
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.booking-header p {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Statistics widgets */
+.booking-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px 0 60px 0;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: white;
+  padding: 24px 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(139, 92, 246, 0.05);
+  text-align: center;
+  min-width: 220px;
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(139, 92, 246, 0.08);
+  border-color: rgba(139, 92, 246, 0.15);
+}
+
+.stat-box h2 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #8b5cf6;
+  margin-bottom: 5px;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-box p {
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Grid columns layout */
+.booking-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* Empty State Styles */
+.bookings-empty-state {
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  border: 1px dashed #e5e7eb;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.empty-calendar-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.bookings-empty-state h3 {
+  font-size: 22px;
+  color: #1f2937;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bookings-empty-state p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.book-now-shortcut-btn {
+  padding: 14px 30px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-now-shortcut-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(139, 92, 246, 0.25);
+}
+
+@media (max-width: 600px) {
+  .booking-page {
+    padding: 60px 4%;
+  }
+}

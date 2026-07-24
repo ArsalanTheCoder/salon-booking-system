@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "Do I need to make an appointment in advance?",
+    "answer": "While we do accept walk-ins based on availability, we highly recommend booking in advance to ensure your preferred time slot and stylist are available."
+  },
+  {
+    "id": 2,
+    "question": "What is your cancellation policy?",
+    "answer": "We kindly request at least 24 hours notice for cancellations. This allows us to offer the appointment opening to other clients on our waiting list."
+  },
+  {
+    "id": 3,
+    "question": "Which brands of hair and skin products do you use?",
+    "answer": "We use premium, organic, and cruelty-free professional brands (like Olaplex, L'Oréal Professionnel, and Dermalogica) to ensure maximum safety and health."
+  },
+  {
+    "id": 4,
+    "question": "Can I book a specific stylist or therapist?",
+    "answer": "Absolutely! During the booking process (either online or by phone), you can select your preferred stylist based on their profile and availability."
+  },
+  {
+    "id": 5,
+    "question": "Do you offer wedding and group event styling?",
+    "answer": "Yes, we offer specialized group bookings and bridal packages including trial makeups and full-day styling. Please get in touch via our Contact page for details."
+  }
+]

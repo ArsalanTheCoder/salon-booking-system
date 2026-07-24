@@ -1,0 +1,174 @@
+.contact-page {
+  padding: 80px 8%;
+  background: #f8f8fc;
+  min-height: 100vh;
+}
+
+.contact-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px auto;
+}
+
+.contact-tag {
+  display: inline-block;
+  background: rgba(139, 92, 246, 0.08);
+  color: #7c3aed;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.contact-header h1 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 15px;
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.contact-header p {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Contact Details Column */
+.contact-details-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  text-align: left;
+  border: 1px solid rgba(139, 92, 246, 0.04);
+}
+
+.info-icon {
+  font-size: 28px;
+  background: rgba(139, 92, 246, 0.08);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.info-text h3 {
+  font-size: 16px;
+  color: #1f2937;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+}
+
+.info-text p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.hours-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+  text-align: left;
+  border: 1px solid rgba(139, 92, 246, 0.04);
+}
+
+.hours-card h3 {
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hours-details-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hours-details-list li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed #f3f4f6;
+  padding-bottom: 8px;
+  font-size: 14px;
+}
+
+.hours-details-list li strong {
+  color: #4b5563;
+}
+
+.hours-details-list li span {
+  color: #6b7280;
+}
+
+.map-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+  border: 4px solid white;
+}
+
+/* Contact Form Column */
+.contact-form-column {
+  text-align: left;
+}
+
+.contact-form-column h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+  font-family: "Outfit", sans-serif;
+}
+
+.form-helper-text {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* Responsiveness options */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .contact-page {
+    padding: 60px 4%;
+  }
+}

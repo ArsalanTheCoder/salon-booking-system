@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Women's Designer Cut & Blowout",
+    "category": "Hair",
+    "price": 45,
+    "duration": "60 Minutes",
+    "description": "Premium haircut customized to your hair texture and face shape. Includes luxury wash, scalp massage, and professional blowout styling.",
+    "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Men's Precision Fade & Style",
+    "category": "Hair",
+    "price": 25,
+    "duration": "30 Minutes",
+    "description": "Sharp skin fade, taper, or classic cut tailored by our master barber. Completed with professional pomade styling and neck shave.",
+    "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Royal Hot Towel Beard Grooming",
+    "category": "Hair",
+    "price": 20,
+    "duration": "30 Minutes",
+    "description": "Precision beard shaping and razor lining, accompanied by relaxing hot towels, custom pre-shave oils, and soothing beard balm.",
+    "image": "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Luxe Balayage & Highlights",
+    "category": "Hair",
+    "price": 110,
+    "duration": "150 Minutes",
+    "description": "Hand-painted balayage highlights for a natural, sun-kissed look. Includes toner/gloss treatment and deep conditioning repair.",
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Hydra-Radiance Collagen Facial",
+    "category": "Skin Care",
+    "price": 65,
+    "duration": "60 Minutes",
+    "description": "Intensive hydration facial utilizing hyaluronic serum, premium collagen mask, steam cleansing, and lymphatic face massage.",
+    "image": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Charcoal Deep-Detox Facial (Men)",
+    "category": "Skin Care",
+    "price": 55,
+    "duration": "50 Minutes",
+    "description": "Formulated specifically for thicker male skin. Activated charcoal extraction clears pores, controls excess oil, and hydrates razor-stressed areas.",
+    "image": "https://images.unsplash.com/photo-1500840216050-6bfc9f59f47f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Volcanic Hot Stone Massage",
+    "category": "Spa",
+    "price": 85,
+    "duration": "75 Minutes",
+    "description": "Full-body Swedish massage combined with polished volcanic basalt stones to melt away deep muscle tension and improve circulation.",
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Lavender Aromatherapy Spa",
+    "category": "Spa",
+    "price": 70,
+    "duration": "60 Minutes",
+    "description": "Calming full-body massage using cold-pressed lavender essential oils, designed to calm the nervous system and relieve chronic stress.",
+    "image": "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Luxury Gel Extensions & Art",
+    "category": "Beauty",
+    "price": 45,
+    "duration": "60 Minutes",
+    "description": "Nail extensions using high-quality protective gel overlays. Completed with custom hand-painted nail art and hydrating cuticle care.",
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Spa Pedicure & Paraffin Bath",
+    "category": "Beauty",
+    "price": 35,
+    "duration": "45 Minutes",
+    "description": "Exfoliating sea salt scrub, mask wrap, nail shaping, and foot massage, finished with a warm, hydrating paraffin wax envelope.",
+    "image": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Organic Keratin Hair Therapy",
+    "category": "Hair",
+    "price": 130,
+    "duration": "120 Minutes",
+    "description": "Formaldehyde-free smoothing treatment that eliminates frizz, adds radiant shine, and cuts down daily blow-dry time by 50% for up to 3 months.",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 12,
+    "name": "HD Glamour Bridal Makeover",
+    "category": "Beauty",
+    "price": 180,
+    "duration": "150 Minutes",
+    "description": "Long-wearing camera-ready HD make-up, premium mink lashes, professional hairstyling, and finishing setting sprays.",
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80"
+  }
+]

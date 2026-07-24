@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Textured Taper Fade (Men)",
+    "category": "Hair",
+    "image": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Golden Balayage Blowout (Women)",
+    "category": "Hair",
+    "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Precision Shave & Beard Detail (Men)",
+    "category": "Hair",
+    "image": "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Charcoal Pore Extraction (Men)",
+    "category": "Skin Care",
+    "image": "https://images.unsplash.com/photo-1500840216050-6bfc9f59f47f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Luxury Gel Extensions & Nail Art (Women)",
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Hydrating Facial & Steaming (Women)",
+    "category": "Skin Care",
+    "image": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 7,
+    "title": "Hot Stone Massage & Therapy (Unisex)",
+    "category": "Spa",
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 8,
+    "title": "Glamour HD Bridal Makeover (Women)",
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80"
+  }
+]

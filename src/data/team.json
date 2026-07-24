@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Isabella Vane",
+    "role": "Master Hairstylist",
+    "experience": "8 Years",
+    "specialty": "Balayage, Pixie Cuts, Hair Treatments",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80",
+    "description": "Isabella is our hair transformations expert, keeping up with global trends and healthy styling techniques."
+  },
+  {
+    "id": 2,
+    "name": "Marcus Stone",
+    "role": "Senior Barber & Groomer",
+    "experience": "6 Years",
+    "specialty": "Precision Fades, Beard Styling, Hot Shaves",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80",
+    "description": "Marcus specializes in classical grooming methods blended with contemporary styles for gentleman."
+  },
+  {
+    "id": 3,
+    "name": "Sophia Bennett",
+    "role": "Lead Skin & Esthetics Specialist",
+    "experience": "10 Years",
+    "specialty": "Chemical Peels, Dermaplaning, Hydrafacials",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "description": "Sophia is passionate about holistic skincare regimes that bring out a natural, healthy glow."
+  },
+  {
+    "id": 4,
+    "name": "Elena Rostova",
+    "role": "Nail & Makeup Artist",
+    "experience": "5 Years",
+    "specialty": "HD Makeup, 3D Nail Art, Acrylic Extensions",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    "description": "Elena ensures your nails and makeup are camera-ready and custom tailored for any special event."
+  }
+]

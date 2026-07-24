@@ -1,0 +1,224 @@
+.services-page {
+  padding: 80px 8%;
+  background: #f8f8fc;
+  min-height: 100vh;
+}
+
+.services-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 50px auto;
+}
+
+.services-tag {
+  display: inline-block;
+  background: rgba(139, 92, 246, 0.08);
+  color: #7c3aed;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.services-header h1 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1f2937;
+  margin-bottom: 15px;
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.services-header p {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Filters & Search bar wrapper */
+.services-filters-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 50px;
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(139, 92, 246, 0.05);
+}
+
+.search-box {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #9ca3af;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px 45px 14px 45px;
+  font-size: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f9fafb;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #8b5cf6;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.1);
+}
+
+.clear-search {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clear-search:hover {
+  color: #1f2937;
+}
+
+.category-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #4b5563;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.filter-btn.active {
+  background: #8b5cf6;
+  color: white;
+  box-shadow: 0 8px 16px rgba(139, 92, 246, 0.2);
+}
+
+/* Service Grid with responsive card flow */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Cards on Desktop */
+  gap: 30px;
+}
+
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .services-filters-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  
+  .search-box {
+    max-width: none;
+    width: 100%;
+  }
+
+  .category-filters {
+    justify-content: center;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 Cards on Tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 Card on Mobile */
+  }
+  
+  .services-page {
+    padding: 60px 4%;
+  }
+}
+
+/* Empty State Styles */
+.services-empty-state {
+  text-align: center;
+  background: white;
+  padding: 60px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+  border: 1px dashed #e5e7eb;
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.empty-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.services-empty-state h3 {
+  font-size: 22px;
+  color: #1f2937;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.services-empty-state p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.reset-filters-btn {
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  background: #8b5cf6;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-filters-btn:hover {
+  background: #7c3aed;
+  transform: translateY(-1px);
+}
